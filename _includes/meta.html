@@ -25,6 +25,22 @@
 <meta itemprop="description" content="{% unless page.layout == 'post' %}{{site.description}}{% else %}{{page.description}}{% endunless %}">
 <meta itemprop="image" content="{% unless page.layout == 'post' %}{{site.site-image}}{% else %}{{page.post-image}}{% endunless %}">
 
+{% if page.url == '/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": {{ site.author-name | jsonify }},
+  "sameAs": [
+    {{ site.artstation_username | prepend: 'https://www.artstation.com/' | jsonify }},
+    {{ site.github_username | prepend: 'https://github.com/' | jsonify }},
+    {{ site.sketchfab_username | prepend: 'https://sketchfab.com/' | jsonify }},
+    {{ site.soundcloud_username | prepend: 'https://soundcloud.com/' | jsonify }}
+  ]
+}
+</script>
+{% endif %}
+
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id={{site.google-analytics}}"></script>
 

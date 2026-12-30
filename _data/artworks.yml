@@ -110,3 +110,11 @@
   description: App logo. 
   width: 1920;
   height: 1080;
+- name: nFix
+  category: vector
+  type: vertical
+  image: https://pxreyoeukohfhvbwcbgd.supabase.co/storage/v1/object/public/pstorage/nfixBBpf.png
+  link: https://pxreyoeukohfhvbwcbgd.supabase.co/storage/v1/object/public/pstorage/nfixBBpf.png
+  description: Company logo. 
+  width: 1920;
+  height: 1080;
