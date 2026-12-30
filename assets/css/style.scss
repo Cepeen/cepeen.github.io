@@ -82,8 +82,12 @@
 scroll-snap-align: center;
 scroll-snap-type: mandatory !important; 
 height: 100vh;
-background-image: radial-gradient(circle, rgba(255,255,255,0) 0%, rgba(0,0,0,1) 100%, rgba(255,255,255,1) 100%), url("https://pxreyoeukohfhvbwcbgd.supabase.co/storage/v1/object/public/pstorage/renders/earth.avif?t=2024-08-11T12%3A10%3A32.540Z"); /* The image used */
-background-color: #ffffff; /* Used if the image is unavailable */
+// Keep a still frame underneath while the browser decodes the animated AVIF.
+background-image:
+  radial-gradient(circle, transparent 0%, #000 100%),
+  url("../images/earth-clouds.avif"),
+  url("../images/earth-poster.webp");
+background-color: #060a11;
 background-position: center; 
 background-repeat: no-repeat; 
 background-size: cover; 

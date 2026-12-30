@@ -3,6 +3,13 @@
   width: 100vw !important;
   height: 100vh !important;
   position: absolute;
+  pointer-events: none;
+  z-index: 0;
   top: 0;
   left: 0;
+}
+
+#about .hero-body > .container {
+  position: relative;
+  z-index: 1;
 }
