@@ -1,4 +1,6 @@
 ---
+seo_title: "Interactive 3D Models"
+description: "Rotate and inspect 3D models by Tomek Tomasik, including a detailed model of the MOTU M4 audio interface."
 title: 3D models
 ---
 

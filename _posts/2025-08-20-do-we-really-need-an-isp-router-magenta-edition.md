@@ -1,4 +1,5 @@
 ---
+seo_description: "My experience with a Magenta internet connection, a public static IP address and alternatives to the router supplied by the ISP."
 title: Do We Really Need an ISP Router? – Magenta Edition
 layout: post
 post-image: https://pxreyoeukohfhvbwcbgd.supabase.co/storage/v1/object/public/post%20images/rack.webp

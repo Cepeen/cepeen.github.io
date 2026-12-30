@@ -1,4 +1,5 @@
 ---
+description: "Read how Tomek Tomasik’s website and mobile apps collect, use and share personal information."
 title: App Privacy Policy
 layout: privacy
 ---

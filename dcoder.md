@@ -1,4 +1,6 @@
 ---
+seo_title: "DCoder – Text Encoder and Decoder"
+description: "Explore DCoder, a browser tool for working with text and classical ciphers."
 title: DCoder
 layout: page
 ---

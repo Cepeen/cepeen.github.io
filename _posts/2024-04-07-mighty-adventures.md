@@ -1,4 +1,5 @@
 ---
+seo_description: "Turning an old Android phone into a server with Termux and Node.js, including the obstacles I encountered along the way."
 title: Mighty adventures!
 layout: post
 description: Monsters that you can summon by performing the alchemical process of

@@ -1,29 +1,27 @@
-<!-- Include Meta Tags Here -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="X-UA-Compatible" content="ie=edge">
-<meta name="viewport" content="width=device-width, height=device-height, initial-scale=1 user-scalable=no, shrink-to-fit=no">
-<meta content='#000000' name='theme-color'/>
-<meta name="keywords" content="{{site.site-keywords}}">
+<meta name="theme-color" content="#000000">
 <meta name="google" content="notranslate">
-<title>{{site.title}}{% if page.title %} | {{page.title}}{% endif %}</title>
+{% capture seo_title %}{{ page.seo_title | default: page.title }}{% unless page.url == '/' %} | {{ site.title }}{% endunless %}{% endcapture %}
+{% assign description = page.seo_description | default: page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace %}
+{% assign canonical = page.url | absolute_url %}
+{% assign image = page.post-image | default: site.site-image | absolute_url %}
+<title>{{ seo_title | escape }}</title>
+<meta name="description" content="{{ description | escape }}">
+<meta name="author" content="{{ site.author-name | escape }}">
+{% if page.noindex %}
+<meta name="robots" content="noindex">
+{% else %}
+<link rel="canonical" href="{{ canonical | escape }}">
+{% endif %}
 
-<!-- Open Graph general (Socialmedia) -->
-<meta name="og:title" content="{{site.title}}{% if page.title %} | {{page.title}}{% endif %}">
-<meta name="og:description" content="{% unless page.layout == 'post' %}{{site.description}}{% else %}{{page.description}}{% endunless %}">
-<meta name="og:image" content="{% unless page.layout == 'post' %}{{site.site-image}}{% else %}{{page.post-image}}{% endunless %}">
-<meta name="og:image:alt" content="{{site.title}}{% if page.title %} | {{page.title}}{% endif %}">
-<meta name="og:url" content="{{site.url}}{{site.baseurl}}{{page.url}}">
-<meta name="og:site_name" content="{{site.title}}{% if page.title %} | {{page.title}}{% endif %}">
-<meta name="og:type" content="website">
-<!-- Search Engine -->
-<meta name="description" content="{% unless page.layout == 'post' %}{{site.description}}{% else %}{{page.description}}{% endunless %}">
-<meta name="image" content="{% unless page.layout == 'post' %}{{site.site-image}}{% else %}{{page.post-image}}{% endunless %}">
-<!-- Schema.org for Google -->
-<meta itemprop="name" content="{{site.title}}{% if page.title %} | {{page.title}}{% endif %}">
-<meta name="author" content="{{site.author-name}}"/>
-<meta itemprop="description" content="{% unless page.layout == 'post' %}{{site.description}}{% else %}{{page.description}}{% endunless %}">
-<meta itemprop="image" content="{% unless page.layout == 'post' %}{{site.site-image}}{% else %}{{page.post-image}}{% endunless %}">
+<meta property="og:title" content="{{ seo_title | escape }}">
+<meta property="og:description" content="{{ description | escape }}">
+<meta property="og:image" content="{{ image | escape }}">
+<meta property="og:image:alt" content="{{ seo_title | escape }}">
+<meta property="og:url" content="{{ canonical | escape }}">
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
 
 {% if page.url == '/' %}
 <script type="application/ld+json">

@@ -1,4 +1,6 @@
 ---
+seo_title: "Clue Notepad Privacy Policy"
+description: "Learn how Clue Notepad handles personal data and cookies and what choices you have when using the app."
 title: privacy policy
 layout: privacy
 ---

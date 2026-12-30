@@ -1,4 +1,5 @@
 ---
+seo_description: "Why I started this blog and how I see creativity, learning and the challenges facing artists."
 title: The purpose.
 layout: post
 post-image: https://pxreyoeukohfhvbwcbgd.supabase.co/storage/v1/object/public/post%20images/liberty.avif?t=2024-08-11T13%3A01%3A23.683Z

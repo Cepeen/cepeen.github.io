@@ -1,4 +1,6 @@
 ---
+seo_title: "Clue Notepad for Cluedo"
+description: "Keep track of clues during a game of Cluedo with Tomek Tomasik’s digital alternative to paper detective sheets."
 title: Clue Notepad
 layout: page
 ---

@@ -1,4 +1,6 @@
 ---
+seo_title: "Wakey! Wakey! – Wake-on-LAN App"
+description: "Wake a computer from your phone with Wakey! Wakey!, a Flutter app that saves device details and sends Wake-on-LAN packets."
 title: Wakey! Wakey!
 ---
 

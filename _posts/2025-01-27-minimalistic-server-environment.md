@@ -1,4 +1,5 @@
 ---
+seo_description: "A tour of my home server setup built around mini PCs and Proxmox, from an old phone to a dedicated server stack."
 title: Minimalistic server environment.
 post-image: https://pxreyoeukohfhvbwcbgd.supabase.co/storage/v1/object/public/post%20images//desk.avif
 description: Home server environment... why not?

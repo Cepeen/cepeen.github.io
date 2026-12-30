@@ -1,4 +1,5 @@
 ---
+seo_description: "Why I decided to repair my Sennheiser HD 201 headphones and give them a second life."
 title: How Dare You!
 post-image: https://pxreyoeukohfhvbwcbgd.supabase.co/storage/v1/object/public/post%20images/senh2.jpg
 description: Let's give our old headphones a new life.

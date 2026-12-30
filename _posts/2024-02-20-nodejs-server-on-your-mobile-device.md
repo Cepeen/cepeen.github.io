@@ -1,4 +1,5 @@
 ---
+seo_description: "How an old phone can host a Node.js server and what to consider when running a backend on a mobile device."
 title: Node.js server on mobile device.
 layout: post
 post-image: https://pxreyoeukohfhvbwcbgd.supabase.co/storage/v1/object/public/post%20images/linux.avif
