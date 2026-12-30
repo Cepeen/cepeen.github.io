@@ -31,6 +31,10 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": {{ site.author-name | jsonify }},
+  "owns": {
+    "@type": "Organization",
+    "name": {{ site.company-name | jsonify }}
+  },
   "sameAs": [
     {{ site.artstation_username | prepend: 'https://www.artstation.com/' | jsonify }},
     {{ site.github_username | prepend: 'https://github.com/' | jsonify }},
